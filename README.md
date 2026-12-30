@@ -13,21 +13,21 @@ SlotWise is a set of AI skills for designing and reviewing booking systems: appo
 
 ## Skills
 
-| | Skill | Helps with |
-| --- | --- | --- |
-| <img src="docs/assets/icons/slotwise.svg" width="28" alt=""> | [slotwise](plugin/skills/slotwise/SKILL.md) | Picks the right skill |
-| <img src="docs/assets/icons/booking-design.svg" width="28" alt=""> | [booking-design](plugin/skills/booking-design/SKILL.md) | Model and lifecycle |
-| <img src="docs/assets/icons/sector-blueprints.svg" width="28" alt=""> | [sector-blueprints](plugin/skills/sector-blueprints/SKILL.md) | Industry patterns |
-| <img src="docs/assets/icons/availability-model.svg" width="28" alt=""> | [availability-model](plugin/skills/availability-model/SKILL.md) | Hours, buffers, capacity |
-| <img src="docs/assets/icons/double-booking.svg" width="28" alt=""> | [double-booking](plugin/skills/double-booking/SKILL.md) | Races and holds |
-| <img src="docs/assets/icons/booking-policies.svg" width="28" alt=""> | [booking-policies](plugin/skills/booking-policies/SKILL.md) | Cancellation and waiting lists |
-| <img src="docs/assets/icons/payments.svg" width="28" alt=""> | [payments](plugin/skills/payments/SKILL.md) | Deposits, refunds, webhooks |
-| <img src="docs/assets/icons/channel-sync.svg" width="28" alt=""> | [channel-sync](plugin/skills/channel-sync/SKILL.md) | Calendars and marketplaces |
-| <img src="docs/assets/icons/notifications.svg" width="28" alt=""> | [notifications](plugin/skills/notifications/SKILL.md) | Confirmations and reminders |
-| <img src="docs/assets/icons/privacy-and-access.svg" width="28" alt=""> | [privacy-and-access](plugin/skills/privacy-and-access/SKILL.md) | Roles and personal data |
-| <img src="docs/assets/icons/localization.svg" width="28" alt=""> | [localization](plugin/skills/localization/SKILL.md) | Languages, RTL, accessibility |
-| <img src="docs/assets/icons/time-zones.svg" width="28" alt=""> | [time-zones](plugin/skills/time-zones/SKILL.md) | UTC and daylight saving |
-| <img src="docs/assets/icons/booking-testing.svg" width="28" alt=""> | [booking-testing](plugin/skills/booking-testing/SKILL.md) | Test plan and release check |
+| Skill | Helps with |
+| --- | --- |
+| <img src="docs/assets/icons/slotwise.svg" width="28" alt=""><br>[slotwise](plugin/skills/slotwise/SKILL.md) | Picks the right skill |
+| <img src="docs/assets/icons/booking-design.svg" width="28" alt=""><br>[booking-design](plugin/skills/booking-design/SKILL.md) | Model and lifecycle |
+| <img src="docs/assets/icons/sector-blueprints.svg" width="28" alt=""><br>[sector-blueprints](plugin/skills/sector-blueprints/SKILL.md) | Industry patterns |
+| <img src="docs/assets/icons/availability-model.svg" width="28" alt=""><br>[availability-model](plugin/skills/availability-model/SKILL.md) | Hours, buffers, capacity |
+| <img src="docs/assets/icons/double-booking.svg" width="28" alt=""><br>[double-booking](plugin/skills/double-booking/SKILL.md) | Races and holds |
+| <img src="docs/assets/icons/booking-policies.svg" width="28" alt=""><br>[booking-policies](plugin/skills/booking-policies/SKILL.md) | Cancellation and waiting lists |
+| <img src="docs/assets/icons/payments.svg" width="28" alt=""><br>[payments](plugin/skills/payments/SKILL.md) | Deposits, refunds, webhooks |
+| <img src="docs/assets/icons/channel-sync.svg" width="28" alt=""><br>[channel-sync](plugin/skills/channel-sync/SKILL.md) | Calendars and marketplaces |
+| <img src="docs/assets/icons/notifications.svg" width="28" alt=""><br>[notifications](plugin/skills/notifications/SKILL.md) | Confirmations and reminders |
+| <img src="docs/assets/icons/privacy-and-access.svg" width="28" alt=""><br>[privacy-and-access](plugin/skills/privacy-and-access/SKILL.md) | Roles and personal data |
+| <img src="docs/assets/icons/localization.svg" width="28" alt=""><br>[localization](plugin/skills/localization/SKILL.md) | Languages, RTL, accessibility |
+| <img src="docs/assets/icons/time-zones.svg" width="28" alt=""><br>[time-zones](plugin/skills/time-zones/SKILL.md) | UTC and daylight saving |
+| <img src="docs/assets/icons/booking-testing.svg" width="28" alt=""><br>[booking-testing](plugin/skills/booking-testing/SKILL.md) | Test plan and release check |
 
 ## Install
 
