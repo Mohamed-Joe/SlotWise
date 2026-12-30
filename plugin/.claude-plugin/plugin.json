@@ -1,0 +1,11 @@
+{
+  "name": "slotwise",
+  "displayName": "SlotWise",
+  "version": "1.0.0",
+  "description": "Design and review booking systems: availability, double-booking, time zones and cancellation rules",
+  "author": { "name": "Mr. Joe", "url": "https://github.com/Mohamed-Joe" },
+  "license": "Apache-2.0",
+  "repository": "https://github.com/Mohamed-Joe/slotwise",
+  "homepage": "https://github.com/Mohamed-Joe/slotwise",
+  "keywords": ["booking", "reservations", "scheduling", "availability", "time-zones"]
+}

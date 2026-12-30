@@ -1,0 +1,12 @@
+{
+  "name": "slotwise",
+  "owner": { "name": "Mr. Joe" },
+  "description": "Design and review booking systems: availability, double-booking, time zones and cancellation rules",
+  "plugins": [
+    {
+      "name": "slotwise",
+      "source": "./plugin",
+      "description": "Design and review booking systems: availability, double-booking, time zones and cancellation rules"
+    }
+  ]
+}
