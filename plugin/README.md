@@ -32,4 +32,4 @@ The plugin contains instructions only: no programs, no hooks and no connectors. 
 
 ## License
 
-Apache-2.0. Copyright 2027 Mr. Joe.
+Apache-2.0. Copyright 2026 Mr. Joe.

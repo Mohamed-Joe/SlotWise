@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Usage: ./install.sh [claude|codex|cursor|gemini|all] [--project DIR] [--uninstall]
-# Copyright 2027 Mr. Joe. Apache-2.0.
+# Copyright 2026 Mr. Joe. Apache-2.0.
 set -euo pipefail
 here="$(cd "$(dirname "$0")" && pwd)"
 src="$here/plugin/skills"

@@ -1,0 +1,35 @@
+name: Copyright year
+
+on:
+  schedule:
+    - cron: "5 22 31 12 *"   # new year in Cairo
+    - cron: "5 3 2 * *"      # monthly catch-up
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update the year
+        run: |
+          bash tools/set-year.sh
+          if git diff --quiet; then exit 0; fi
+          git config user.name "Mr. Joe"
+          git config user.email "150440103+Mohamed-Joe@users.noreply.github.com"
+          git commit -am "Update copyright year"
+          git push origin HEAD:main
+          out="$(mktemp -d)"
+          (cd plugin && zip -qr "$out/slotwise-plugin.zip" .)
+          mkdir "$out/s"
+          (cd plugin/skills && for d in */; do zip -qr "$out/s/${d%/}.zip" "${d%/}"; done)
+          (cd "$out/s" && zip -q ../slotwise-skills.zip ./*.zip)
+          git fetch origin downloads
+          git checkout downloads
+          cp "$out"/*.zip .
+          git add ./*.zip
+          git commit -m "Update download files"
+          git push origin downloads
