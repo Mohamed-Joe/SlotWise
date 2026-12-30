@@ -1,0 +1,19 @@
+{
+  "name": "slotwise",
+  "version": "1.1.0",
+  "description": "Design and review booking systems of any kind",
+  "author": { "name": "Mr. Joe", "url": "https://github.com/Mohamed-Joe" },
+  "license": "Apache-2.0",
+  "repository": "https://github.com/Mohamed-Joe/SlotWise",
+  "skills": "./plugin/skills/",
+  "interface": {
+    "displayName": "SlotWise",
+    "shortDescription": "Design and review booking systems",
+    "developerName": "Mr. Joe",
+    "category": "Developer Tools",
+    "websiteURL": "https://github.com/Mohamed-Joe/SlotWise",
+    "brandColor": "#F5B841",
+    "logo": "./docs/assets/logo.png",
+    "composerIcon": "./docs/assets/logo.png"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "name": "slotwise",
+  "interface": { "displayName": "SlotWise" },
+  "plugins": [
+    {
+      "name": "slotwise",
+      "source": { "source": "url", "url": "https://github.com/Mohamed-Joe/SlotWise.git", "ref": "main" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Developer Tools"
+    }
+  ]
+}

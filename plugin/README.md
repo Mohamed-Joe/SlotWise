@@ -6,6 +6,14 @@ Design and review booking systems with Claude: appointments, rooms, rentals, cla
 
 | Skill | What it does |
 | --- | --- |
+| slotwise | Picks the right skill |
+| sector-blueprints | Patterns for appointments, stays, venues and transport |
+| payments | Deposits, refunds and payment notifications |
+| channel-sync | Calendars, marketplaces and migration |
+| notifications | Confirmations and reminders |
+| privacy-and-access | Roles, personal data and abuse |
+| localization | Languages, right-to-left and accessibility |
+| booking-testing | Test plan and release check |
 | booking-design | Entities, lifecycle, invariants and operations for a new system |
 | availability-model | Opening hours, exceptions, buffers, capacity and free slots |
 | double-booking | Finds and fixes race conditions that sell a slot twice |
