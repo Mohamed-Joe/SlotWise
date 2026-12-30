@@ -1,8 +1,15 @@
-<p align="center"><img src="docs/assets/banner.svg" alt="SlotWise: design booking systems that never sell a slot twice" width="100%"></p>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/banner.svg">
+    <img src="docs/assets/banner-light.svg" alt="SlotWise: booking systems that never sell a slot twice" width="100%">
+  </picture>
+</p>
 
 # SlotWise
 
 SlotWise is a set of AI skills for designing and reviewing booking systems: appointments, stays, rentals, restaurants, events, classes, courts, transport and home services.
+
+![Claude](docs/assets/platforms/tile-claude.svg) ![Claude Code](docs/assets/platforms/tile-claude-code.svg) ![Codex](docs/assets/platforms/tile-codex.svg) ![ChatGPT](docs/assets/platforms/tile-chatgpt.svg) ![Cursor](docs/assets/platforms/tile-cursor.svg) ![Gemini](docs/assets/platforms/tile-gemini.svg)
 
 ## Skills
 
@@ -24,6 +31,24 @@ SlotWise is a set of AI skills for designing and reviewing booking systems: appo
 
 ## Install
 
+**Download:** [plugin ZIP](https://github.com/Mohamed-Joe/SlotWise/raw/downloads/slotwise-plugin.zip) · [all skills ZIP](https://github.com/Mohamed-Joe/SlotWise/raw/downloads/slotwise-skills.zip)
+
+**Terminal (macOS, Linux):**
+```
+git clone https://github.com/Mohamed-Joe/SlotWise
+./SlotWise/install.sh all
+```
+**PowerShell:**
+```
+git clone https://github.com/Mohamed-Joe/SlotWise
+powershell -ExecutionPolicy Bypass -File .\SlotWise\install.ps1
+```
+**CMD:**
+```
+git clone https://github.com/Mohamed-Joe/SlotWise
+SlotWise\install.cmd
+```
+
 Claude, Claude Code, Codex, Gemini CLI, Cursor, ChatGPT or any other assistant: see [Installation](docs/INSTALL.md).
 
 ## Try asking
@@ -33,8 +58,27 @@ Claude, Claude Code, Codex, Gemini CLI, Cursor, ChatGPT or any other assistant: 
 - Write cancellation and deposit rules for a padel court.
 - Plan calendar sync for an apartment listed on two marketplaces.
 
-## Project
+## What it does
 
-[Support](SUPPORT.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md) · [License](LICENSE)
+| It does | It does not |
+|---|---|
+| Guide design and review of booking systems | Run a booking system for you |
+| Give instructions your assistant follows | Collect data: no server, account or tracking |
+| Point out where legal or payment advice is needed | Replace that advice |
 
-SlotWise contains instructions only. It runs no programs and collects nothing. It does not replace legal, tax or payment compliance advice.
+The plugin is the `plugin/` folder and contains instructions only. The install scripts run only if you start them.
+
+## More
+
+[Installation](docs/INSTALL.md) · [Support](SUPPORT.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md)
+
+## License
+
+[Apache-2.0](LICENSE). Copyright 2027 Mr. Joe. Product names and logos belong to their owners and do not imply endorsement.
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/assets/signature-dark.svg?v=2027">
+    <img src="docs/assets/signature-light.svg?v=2027" alt="Signature of Mr. Joe, copyright 2027" width="260">
+  </picture>
+</p>
