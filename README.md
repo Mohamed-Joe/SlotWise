@@ -11,7 +11,11 @@ SlotWise is a set of AI skills for designing and reviewing booking systems: appo
 
 ![Claude](docs/assets/platforms/tile-claude.svg) ![Claude Code](docs/assets/platforms/tile-claude-code.svg) ![Codex](docs/assets/platforms/tile-codex.svg) ![ChatGPT](docs/assets/platforms/tile-chatgpt.svg) ![Cursor](docs/assets/platforms/tile-cursor.svg) ![Gemini](docs/assets/platforms/tile-gemini.svg)
 
-## Skills
+[Skills](#skills) · [Install](#install) · [Try asking](#try-asking) · [What it does](#what-it-does) · [Changelog](CHANGELOG.md)
+
+<a name="skills"></a>
+
+## <img src="docs/assets/icons/section-blocks.svg" width="22" height="22" align="absmiddle" alt=""> Skills
 
 | Skill | Helps with |
 | --- | --- |
@@ -29,7 +33,9 @@ SlotWise is a set of AI skills for designing and reviewing booking systems: appo
 | <img src="docs/assets/icons/time-zones.svg" width="28" alt=""><br>[time-zones](plugin/skills/time-zones/SKILL.md) | UTC and daylight saving |
 | <img src="docs/assets/icons/booking-testing.svg" width="28" alt=""><br>[booking-testing](plugin/skills/booking-testing/SKILL.md) | Test plan and release check |
 
-## Install
+<a name="install"></a>
+
+## <img src="docs/assets/icons/section-download.svg" width="22" height="22" align="absmiddle" alt=""> Install
 
 **Download:** [plugin ZIP](https://github.com/Mohamed-Joe/SlotWise/raw/downloads/slotwise-plugin.zip) · [all skills ZIP](https://github.com/Mohamed-Joe/SlotWise/raw/downloads/slotwise-skills.zip)
 
@@ -51,14 +57,18 @@ SlotWise\install.cmd
 
 Claude, Claude Code, Codex, Gemini CLI, Cursor, ChatGPT or any other assistant: see [Installation](docs/INSTALL.md).
 
-## Try asking
+<a name="try-asking"></a>
+
+## <img src="docs/assets/icons/section-message-circle.svg" width="22" height="22" align="absmiddle" alt=""> Try asking
 
 - Design booking for a clinic with three doctors and shared rooms.
 - Can two guests get the last room in this code?
 - Write cancellation and deposit rules for a padel court.
 - Plan calendar sync for an apartment listed on two marketplaces.
 
-## What it does
+<a name="what-it-does"></a>
+
+## <img src="docs/assets/icons/section-shield-check.svg" width="22" height="22" align="absmiddle" alt=""> What it does
 
 | It does | It does not |
 |---|---|
@@ -68,11 +78,15 @@ Claude, Claude Code, Codex, Gemini CLI, Cursor, ChatGPT or any other assistant: 
 
 The plugin is the `plugin/` folder and contains instructions only. The install scripts run only if you start them.
 
-## More
+<a name="more"></a>
+
+## <img src="docs/assets/icons/section-book-open.svg" width="22" height="22" align="absmiddle" alt=""> More
 
 [Installation](docs/INSTALL.md) · [Support](SUPPORT.md) · [Contributing](CONTRIBUTING.md) · [Security](SECURITY.md) · [Changelog](CHANGELOG.md)
 
-## License
+<a name="license"></a>
+
+## <img src="docs/assets/icons/section-scale.svg" width="22" height="22" align="absmiddle" alt=""> License
 
 [Apache-2.0](LICENSE). Copyright 2026 Mr. Joe. Product names and logos belong to their owners and do not imply endorsement.
 
