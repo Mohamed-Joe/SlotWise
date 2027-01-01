@@ -1,5 +1,5 @@
 # Usage: .\install.ps1 [-Target claude|codex|cursor|gemini|all] [-Project DIR] [-Uninstall]
-# Copyright 2026 Mr. Joe. Apache-2.0.
+# Copyright 2027 Mr. Joe. Apache-2.0.
 param(
   [ValidateSet('claude','codex','cursor','gemini','all')][string]$Target = 'all',
   [string]$Project = $HOME,
